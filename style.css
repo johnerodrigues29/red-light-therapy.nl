@@ -45,3 +45,58 @@ body.menu-open{overflow:hidden}
 @media(min-width:721px){
  .nav-dropdown{max-height:calc(100vh - 112px);max-height:calc(100dvh - 112px);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable;scroll-padding-block:8px;-webkit-overflow-scrolling:touch}
 }
+/* Review links grouped by brand. */
+.nav-review-brands {
+  width: min(344px, calc(100vw - 32px));
+}
+.nav-review-brands > li + li {
+  border-top: 1px solid var(--line);
+}
+.nav-brand > summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 10px 14px;
+  list-style: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 650;
+  border-radius: 8px;
+}
+.nav-brand > summary::-webkit-details-marker {
+  display: none;
+}
+.nav-brand > summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border: solid var(--red);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.nav-brand[open] > summary::after {
+  transform: rotate(225deg);
+}
+.nav-brand[open] > summary,
+.nav-brand > summary:hover {
+  background: var(--soft);
+}
+.nav-brand-links {
+  list-style: none;
+  margin: 4px 0 10px 13px;
+  padding: 0 0 0 7px;
+  border-left: 1px solid var(--line);
+}
+@media (max-width: 720px) {
+  .nav-review-brands {
+    width: 100%;
+  }
+  .nav-brand > summary {
+    min-height: 48px;
+    font-size: 15px;
+  }
+}
+

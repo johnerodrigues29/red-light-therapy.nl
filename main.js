@@ -40,6 +40,13 @@ document.addEventListener('DOMContentLoaded', () => {
         else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
       }
       if (event.key !== 'Escape') return;
+      const openBrand = document.activeElement?.closest('.nav-brand[open]');
+      if (openBrand && openBrand.closest('.nav-group')?.open) {
+        event.preventDefault();
+        openBrand.open = false;
+        openBrand.querySelector('summary').focus();
+        return;
+      }
       const openGroup = groups.find(group => group.open);
       if (openGroup) { openGroup.open = false; openGroup.querySelector('summary').focus(); }
       else if (nav.classList.contains('is-open')) { closeMenu(); toggle.focus(); }
