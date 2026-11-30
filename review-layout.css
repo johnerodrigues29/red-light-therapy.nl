@@ -18,3 +18,8 @@
 .review-landing .review-faq>p{margin:0;padding:0 24px 24px;color:var(--muted);font-size:15px;line-height:1.8}
 .review-landing .review-faq summary:focus-visible{outline:2px solid var(--red);outline-offset:-4px;border-radius:10px}
 @media(max-width:760px){.review-landing .review-faq summary{padding:18px;font-size:15px;gap:16px}.review-landing .review-faq>p{padding:0 18px 20px}.review-landing #faq>h2{text-align:left}}
+
+.review-landing main > .review-affiliate-note {
+  font-size: 14px;
+  margin: 12px 0 0;
+}
