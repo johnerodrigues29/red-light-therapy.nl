@@ -23,3 +23,9 @@
   font-size: 14px;
   margin: 12px 0 0;
 }
+
+@media (min-width: 761px) {
+  .review-landing:not(.offers-page) main > section > :is(h2, h3, p, ul, ol, .cta-wrapper, .review-faq) {
+    max-width: none;
+  }
+}
